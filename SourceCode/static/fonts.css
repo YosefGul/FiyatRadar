@@ -1,0 +1,26 @@
+@font-face {
+  font-family: f0;
+  font-weight: 100 1000;
+  src: url(fonts/dm-sans-latin-wght-normal.woff2) format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: f0;
+  font-weight: 100 1000;
+  src: url(fonts/dm-sans-latin-ext-wght-normal.woff2) format("woff2");
+  font-display: swap;
+  unicode-range: U+0100-024F, U+1E00-1EFF;
+}
+@font-face {
+  font-family: f1;
+  font-weight: 100 1000;
+  src: url(fonts/manrope-latin-wght-normal.woff2) format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: f1;
+  font-weight: 100 1000;
+  src: url(fonts/manrope-latin-ext-wght-normal.woff2) format("woff2");
+  font-display: swap;
+  unicode-range: U+0100-024F, U+1E00-1EFF;
+}

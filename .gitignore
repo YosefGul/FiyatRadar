@@ -1,0 +1,10 @@
+.env
+*.local
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+SourceCode/static/photos/
+*.log
+.DS_Store
+*.local.pdf

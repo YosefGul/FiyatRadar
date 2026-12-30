@@ -1,0 +1,37 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: fiyatradar
+      POSTGRES_USER: radar
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?Once baslat betigini calistirin}
+      TZ: Europe/Istanbul
+    ports:
+      - "127.0.0.1:${DB_PORT:-55489}:5432"
+    volumes:
+      - radar-data:/var/lib/postgresql/data
+      - ./SourceCode/sql/01-schema.sql:/docker-entrypoint-initdb.d/01.sql:ro
+      - ./SourceCode/sql/02-seed.sql:/docker-entrypoint-initdb.d/02.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL","pg_isready -h 127.0.0.1 -U radar -d fiyatradar"]
+      interval: 2s
+      timeout: 5s
+      retries: 40
+  web:
+    build: .
+    environment:
+      DB_HOST: db
+      DB_PORT: 5432
+      DB_PASSWORD: ${DB_PASSWORD}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+      TZ: Europe/Istanbul
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:${WEB_PORT:-8217}:8000"
+    volumes:
+      - ./SourceCode:/app/SourceCode:ro
+      - ./Data:/app/Data:ro
+volumes:
+  radar-data:

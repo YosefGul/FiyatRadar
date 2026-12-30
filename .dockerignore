@@ -1,0 +1,6 @@
+*
+!requirements.txt
+!SourceCode/
+!Data/
+**/__pycache__
+SourceCode/static/photos/

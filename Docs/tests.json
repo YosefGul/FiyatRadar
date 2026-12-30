@@ -1,0 +1,242 @@
+[
+ [
+  1,
+  "Yetki",
+  "Ziyaretçi ile yönetim listesi aç",
+  "401",
+  "401",
+  "Geçti"
+ ],
+ [
+  2,
+  "Özet",
+  "Gösterge panelinde ölçüm sayısını al",
+  "13320",
+  "13320",
+  "Geçti"
+ ],
+ [
+  3,
+  "Katalog",
+  "Kargo dahil MAX-P tutarını oku",
+  "18499",
+  "18499",
+  "Geçti"
+ ],
+ [
+  4,
+  "Analiz",
+  "Tüm raporları varsayılan parametrelerle çalıştır",
+  "30",
+  "30",
+  "Geçti"
+ ],
+ [
+  5,
+  "Sorgu sınırı",
+  "Tanımsız sorgu no. 99 gönder",
+  "404",
+  "404",
+  "Geçti"
+ ],
+ [
+  6,
+  "Boş sonuç",
+  "Olmayan bir SKU metniyle filtrele",
+  "0",
+  "0",
+  "Geçti"
+ ],
+ [
+  7,
+  "Filtre",
+  "Pembe kulaklık ara",
+  "1",
+  "1",
+  "Geçti"
+ ],
+ [
+  8,
+  "Tarih",
+  "Ters tarih aralığıyla rapor iste",
+  "400",
+  "400",
+  "Geçti"
+ ],
+ [
+  9,
+  "Kargo farkı",
+  "Kargo nedeniyle sıra değişen teklif var mı?",
+  "True",
+  "True",
+  "Geçti"
+ ],
+ [
+  10,
+  "Kayıt",
+  "Üye ve profil oluştur",
+  "200",
+  "200",
+  "Geçti"
+ ],
+ [
+  11,
+  "Eşsizlik",
+  "Aynı e-postayı tekrar kaydet",
+  "400",
+  "400",
+  "Geçti"
+ ],
+ [
+  12,
+  "Rol ayrımı",
+  "Üye ile yönetim ekranı iste",
+  "403",
+  "403",
+  "Geçti"
+ ],
+ [
+  13,
+  "Favori",
+  "Aynı seçeneği iki kez ekle",
+  "[1]",
+  "[1]",
+  "Geçti"
+ ],
+ [
+  14,
+  "Hedef",
+  "Negatif alarm gir",
+  "400",
+  "400",
+  "Geçti"
+ ],
+ [
+  15,
+  "Alarm",
+  "Hedefi 19.000 TL ayarla ve eşleşmeyi oku",
+  "18499",
+  "18499",
+  "Geçti"
+ ],
+ [
+  16,
+  "Çıkış",
+  "Oturum kapandıktan sonra profili oku",
+  "None",
+  "None",
+  "Geçti"
+ ],
+ [
+  17,
+  "Giriş",
+  "Yönetici girişi yap",
+  "200",
+  "200",
+  "Geçti"
+ ],
+ [
+  18,
+  "Listeleme",
+  "Tüm yönetim kaynaklarını oku",
+  "12",
+  "12",
+  "Geçti"
+ ],
+ [
+  19,
+  "Ekleme",
+  "Yeni kategoriyi listede ara",
+  "1",
+  "1",
+  "Geçti"
+ ],
+ [
+  20,
+  "Güncelleme",
+  "Kategorinin adını değiştir",
+  "200",
+  "200",
+  "Geçti"
+ ],
+ [
+  21,
+  "Silme",
+  "Deneme kategorisini sil",
+  "200",
+  "200",
+  "Geçti"
+ ],
+ [
+  22,
+  "Bağlı kayıt",
+  "Telefon kategorisini silmeyi dene",
+  "400",
+  "400",
+  "Geçti"
+ ],
+ [
+  23,
+  "Ölçüm tarihi",
+  "Gelecek güne fiyat yaz",
+  "400",
+  "400",
+  "Geçti"
+ ],
+ [
+  24,
+  "Fiyat kontrolü",
+  "Sıfır fiyat kaydet",
+  "400",
+  "400",
+  "Geçti"
+ ],
+ [
+  25,
+  "Stok",
+  "Negatif stok kaydet",
+  "400",
+  "400",
+  "Geçti"
+ ],
+ [
+  26,
+  "Kargo",
+  "Negatif kargo gir",
+  "400",
+  "400",
+  "Geçti"
+ ],
+ [
+  27,
+  "Yeni ölçüm",
+  "Yeni teklifin kargo dahil toplamını oku",
+  "1015",
+  "1015",
+  "Geçti"
+ ],
+ [
+  28,
+  "Stok tükenmesi",
+  "Stoksuz ilanın eski fiyatı geri dönmesin",
+  "False",
+  "False",
+  "Geçti"
+ ],
+ [
+  29,
+  "CSV aktarımı",
+  "Geçerli, tekrarlı ve hatalı fiyatları ayrıştır",
+  "[2, 2]",
+  "[2, 2]",
+  "Geçti"
+ ],
+ [
+  30,
+  "Geçmiş",
+  "Başlangıç ölçümlerini ve üç ek satırı say",
+  "13323",
+  "13323",
+  "Geçti"
+ ]
+]
